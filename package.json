@@ -1,0 +1,24 @@
+{
+  "name": "envstash",
+  "version": "0.0.1",
+  "description": "Securely sync .env files",
+  "main": "index.js",
+  "scripts": {
+    "envstash": "./bin/envstash.js"
+  },
+  "keywords": [
+    "env",
+    "environment",
+    "secrets"
+  ],
+  "author": "npm@mephi.io",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jonasDragesetLindaas/envstash.git"
+  },
+  "bugs": {
+    "url": "https://github.com/JonasDragesetLindaas/envstash/issues"
+  },
+  "homepage": "https://envstash.dev"
+}
